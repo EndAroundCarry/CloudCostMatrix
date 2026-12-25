@@ -1,19 +1,19 @@
 {
   "meta": {
     "mode": "live",
-    "lastSyncedAt": "2026-12-24T21:09:58.897Z",
+    "lastSyncedAt": "2026-12-25T11:24:16.992Z",
     "syncedBy": "scripts/sync-prices.mjs",
     "sources": {
-      "AWS": "live@2026-12-24T21:09:58.897Z",
-      "AZURE": "live@2026-12-24T21:09:58.897Z",
-      "GCP": "live@2026-12-24T21:09:58.897Z",
-      "ORACLE": "live@2026-12-24T21:09:58.897Z",
-      "IBM": "live@2026-12-24T21:09:58.897Z",
-      "DIGITALOCEAN": "live@2026-12-24T21:09:58.897Z",
+      "AWS": "live@2026-12-25T11:24:16.992Z",
+      "AZURE": "live@2026-12-25T11:24:16.992Z",
+      "GCP": "live@2026-12-25T11:24:16.992Z",
+      "ORACLE": "live@2026-12-25T11:24:16.992Z",
+      "IBM": "live@2026-12-25T11:24:16.992Z",
+      "DIGITALOCEAN": "live@2026-12-25T11:24:16.992Z",
       "ALIBABA": "seed",
-      "LINODE": "live@2026-12-24T21:09:58.897Z",
-      "OVHCLOUD": "fx-converted@2026-12-24T21:09:58.897Z",
-      "VULTR": "live@2026-12-24T21:09:58.897Z"
+      "LINODE": "live@2026-12-25T11:24:16.992Z",
+      "OVHCLOUD": "fx-converted@2026-12-25T11:24:16.992Z",
+      "VULTR": "live@2026-12-25T11:24:16.992Z"
     },
     "fx": {
       "OVHCLOUD": {

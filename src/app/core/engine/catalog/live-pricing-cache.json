@@ -1,26 +1,26 @@
 {
   "meta": {
     "mode": "live",
-    "lastSyncedAt": "2026-12-31T12:00:12.457Z",
+    "lastSyncedAt": "2026-12-31T21:45:56.743Z",
     "syncedBy": "scripts/sync-prices.mjs",
     "sources": {
-      "AWS": "live@2026-12-31T12:00:12.457Z",
-      "AZURE": "live@2026-12-30T11:39:08.154Z",
-      "GCP": "live@2026-12-31T12:00:12.457Z",
-      "ORACLE": "live@2026-12-31T12:00:12.457Z",
-      "IBM": "live@2026-12-31T12:00:12.457Z",
-      "DIGITALOCEAN": "live@2026-12-31T12:00:12.457Z",
+      "AWS": "live@2026-12-31T21:45:56.743Z",
+      "AZURE": "live@2026-12-31T21:45:56.743Z",
+      "GCP": "live@2026-12-31T21:45:56.743Z",
+      "ORACLE": "live@2026-12-31T21:45:56.743Z",
+      "IBM": "live@2026-12-31T21:45:56.743Z",
+      "DIGITALOCEAN": "live@2026-12-31T21:45:56.743Z",
       "ALIBABA": "seed",
-      "LINODE": "live@2026-12-31T12:00:12.457Z",
-      "OVHCLOUD": "fx-converted@2026-12-31T12:00:12.457Z",
-      "VULTR": "live@2026-12-31T12:00:12.457Z"
+      "LINODE": "live@2026-12-31T21:45:56.743Z",
+      "OVHCLOUD": "fx-converted@2026-12-31T21:45:56.743Z",
+      "VULTR": "live@2026-12-31T21:45:56.743Z"
     },
     "fx": {
       "OVHCLOUD": {
         "base": "EUR",
         "quote": "USD",
-        "rate": 1.0597,
-        "date": "2026-12-30",
+        "rate": 1.0585,
+        "date": "2026-12-31",
         "source": "https://api.frankfurter.app/latest?from=EUR&to=USD"
       }
     }
@@ -732,10 +732,10 @@
           "name": "b3-8",
           "vCpu": 2,
           "ramGb": 4,
-          "hourlyOnDemandLinux": 0.0543,
-          "hourly1YrReservedLinux": 0.0407,
-          "hourly3YrReservedLinux": 0.0353,
-          "hourlySpotLinux": 0.0353,
+          "hourlyOnDemandLinux": 0.0542,
+          "hourly1YrReservedLinux": 0.0406,
+          "hourly3YrReservedLinux": 0.0352,
+          "hourlySpotLinux": 0.0352,
           "windowsHourlySurcharge": 0.0081
         },
         {
@@ -743,10 +743,10 @@
           "name": "b3-16",
           "vCpu": 2,
           "ramGb": 8,
-          "hourlyOnDemandLinux": 0.1084,
-          "hourly1YrReservedLinux": 0.0813,
-          "hourly3YrReservedLinux": 0.0705,
-          "hourlySpotLinux": 0.0705,
+          "hourlyOnDemandLinux": 0.1083,
+          "hourly1YrReservedLinux": 0.0812,
+          "hourly3YrReservedLinux": 0.0704,
+          "hourlySpotLinux": 0.0704,
           "windowsHourlySurcharge": 0.0115
         },
         {
@@ -754,10 +754,10 @@
           "name": "b3-32",
           "vCpu": 4,
           "ramGb": 16,
-          "hourlyOnDemandLinux": 0.2168,
-          "hourly1YrReservedLinux": 0.1626,
-          "hourly3YrReservedLinux": 0.1409,
-          "hourlySpotLinux": 0.1409,
+          "hourlyOnDemandLinux": 0.2166,
+          "hourly1YrReservedLinux": 0.1624,
+          "hourly3YrReservedLinux": 0.1408,
+          "hourlySpotLinux": 0.1408,
           "windowsHourlySurcharge": 0.0323
         },
         {
@@ -765,10 +765,10 @@
           "name": "b3-64",
           "vCpu": 8,
           "ramGb": 32,
-          "hourlyOnDemandLinux": 0.4336,
-          "hourly1YrReservedLinux": 0.3252,
-          "hourly3YrReservedLinux": 0.2818,
-          "hourlySpotLinux": 0.2818,
+          "hourlyOnDemandLinux": 0.4331,
+          "hourly1YrReservedLinux": 0.3248,
+          "hourly3YrReservedLinux": 0.2815,
+          "hourlySpotLinux": 0.2815,
           "windowsHourlySurcharge": 0.0922
         },
         {
@@ -776,10 +776,10 @@
           "name": "c3-32",
           "vCpu": 16,
           "ramGb": 32,
-          "hourlyOnDemandLinux": 0.3868,
-          "hourly1YrReservedLinux": 0.2901,
-          "hourly3YrReservedLinux": 0.2514,
-          "hourlySpotLinux": 0.2514,
+          "hourlyOnDemandLinux": 0.3864,
+          "hourly1YrReservedLinux": 0.2898,
+          "hourly3YrReservedLinux": 0.2512,
+          "hourlySpotLinux": 0.2512,
           "windowsHourlySurcharge": 0.1632
         },
         {
@@ -787,10 +787,10 @@
           "name": "r3-128",
           "vCpu": 16,
           "ramGb": 128,
-          "hourlyOnDemandLinux": 0.5616,
-          "hourly1YrReservedLinux": 0.4212,
-          "hourly3YrReservedLinux": 0.365,
-          "hourlySpotLinux": 0.365,
+          "hourlyOnDemandLinux": 0.561,
+          "hourly1YrReservedLinux": 0.4208,
+          "hourly3YrReservedLinux": 0.3647,
+          "hourlySpotLinux": 0.3647,
           "windowsHourlySurcharge": 0.2419
         },
         {
@@ -798,23 +798,23 @@
           "name": "r3-256",
           "vCpu": 32,
           "ramGb": 128,
-          "hourlyOnDemandLinux": 1.1222,
-          "hourly1YrReservedLinux": 0.8417,
-          "hourly3YrReservedLinux": 0.7294,
-          "hourlySpotLinux": 0.7294,
+          "hourlyOnDemandLinux": 1.121,
+          "hourly1YrReservedLinux": 0.8407,
+          "hourly3YrReservedLinux": 0.7287,
+          "hourlySpotLinux": 0.7287,
           "windowsHourlySurcharge": 0.3687
         }
       ],
       "storage": {
         "HOT": {
           "tier": "HOT",
-          "costPerGbMonth": 0.007418,
+          "costPerGbMonth": 0.00741,
           "costPer10kReads": 0.004,
           "costPer10kWrites": 0.05
         },
         "ARCHIVE": {
           "tier": "ARCHIVE",
-          "costPerGbMonth": 0.002543,
+          "costPerGbMonth": 0.00254,
           "costPer10kReads": 0.5,
           "costPer10kWrites": 0.3
         }
